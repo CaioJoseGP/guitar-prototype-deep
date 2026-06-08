@@ -27,7 +27,7 @@ public class Violao implements Cloneable {
             clonado.tipoCorda = this.tipoCorda.clone();
             return clonado;
         } catch (CloneNotSupportedException e) {
-            return null;
+            throw new RuntimeException("Erro ao clonar o objeto", e);
         }
     }
 }

@@ -13,7 +13,7 @@ public class TipoCorda implements Cloneable {
         try {
             return (TipoCorda) super.clone();
         } catch (CloneNotSupportedException e) {
-            return null;
+            throw new RuntimeException("Erro ao clonar o objeto", e);
         }
     }
 }

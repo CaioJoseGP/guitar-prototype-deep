@@ -6,8 +6,8 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
 
         System.out.println("=== Sistema de Pedidos - Fábrica de Violões (Deep Clone) ===");
-        System.out.println("Modelos: Classico, Folk, Flat, Jumbo, 7Cordas, 12Cordas, Zero, DuploZero, TriploZero");
-        System.out.print("Qual violão você deseja? ");
+        System.out.println("Modelos: Classico, Folk, Flet, Jumbo, 7Cordas, 12Cordas, Zero, DuploZero, TriploZero");
+        System.out.print("Qual violão você deseja? (digite exatamente como escrito acima) ");
         
         String escolha = scanner.nextLine();
         Violao v1 = fabrica.getViolao(escolha);
